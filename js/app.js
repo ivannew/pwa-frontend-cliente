@@ -2,7 +2,7 @@
 // PWA CLIENTE: js/app.js (FINAL)
 // ==========================================================
 
-const API_URL = 'https://pwa-backend-api-hgtb.onrender.com/productos'; 
+const API_URL = 'https://pwa-backend-api-1.onrender.com/productos'; 
 
 const statusMessage = document.getElementById('connection-status');
 const productosList = document.getElementById('productos-list');
